@@ -1,7 +1,5 @@
 /* ============================================================
    BROKEN OATHS — FICHES & ANNEXES
-   CSS partagé : à héberger dans broken-oaths.css sur GitHub
-   Format : une règle par ligne. Variables issues du thème.
    ============================================================ */
 
 /* 01 — SOCLE DES FICHES NARRATIVES : CLASSIQUES ET ANNEXES */
@@ -190,3 +188,35 @@
   .bo-presa-player-body {padding:16px 17px 4px;}
   .bo-presa-player-grid {grid-template-columns:1fr;}
 }
+
+/* 06 — BROKEN OATHS : EFFETS TYPOGRAPHIQUES POUR RP */
+
+/* 06.1 — GRAS */
+.bo-g {font-weight:700;color:var(--accentClr);letter-spacing:.3px;}
+.bo-gs {font-family:var(--fontspecial),Georgia,serif;font-size:1.35em;font-weight:600;color:var(--accentClr);}
+.bo-gd {font-weight:800;letter-spacing:.4px;background:linear-gradient(90deg,color-mix(in srgb,var(--neutralDark) 35%,var(--textColor)) 0%,color-mix(in srgb,var(--neutralDarker) 65%,var(--textColor)) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--textColor);}
+
+/* 06.2 — ITALIQUES */
+.bo-ic {font-family:Georgia,serif;font-size:1.08em;font-style:italic;color:var(--accentClr);}
+.bo-i {font-family:Georgia,serif;font-style:italic;color:var(--textColor);letter-spacing:1px;opacity:.75;}
+
+/* 06.3 — SOULIGNEMENTS ET ACCENTS */
+.bo-u {color:var(--accentClr);font-weight:600;text-decoration:underline;text-decoration-color:var(--accentClr);text-decoration-thickness:1px;text-underline-offset:4px;}
+.bo-md {padding:1px 5px;background:color-mix(in srgb,var(--accentClr) 13%,transparent);color:var(--textColor);font-weight:600;}
+.bo-hl {padding:2px 6px;background:var(--accentClr);color:var(--neutral);font-weight:600;}
+.bo-av {display:inline-block;padding:0 6px;border-left:3px solid var(--accentClr);font-style:italic;color:var(--textColor);}
+
+/* 06.4 — TYPOGRAPHIES SPÉCIALES */
+.bo-pc {font-family:Georgia,serif;font-variant:small-caps;font-weight:700;letter-spacing:1px;color:var(--accentClr);}
+.bo-ins {font-family:var(--fontspecial),Georgia,serif;font-size:1.2em;letter-spacing:2px;text-transform:uppercase;color:var(--accentClr);}
+.bo-sig {font-family:var(--fontspecial),Georgia,serif;font-size:1.45em;font-style:italic;color:var(--accentClr);text-decoration:underline;text-decoration-color:var(--neutralDarker);text-decoration-thickness:1px;text-underline-offset:5px;}
+
+/* 06.5 — SCEAU ET CITATION */
+.bo-sc {display:inline-block;padding:3px 9px;border:1px solid var(--accentClr);background:var(--neutralDark);color:var(--accentClr);font-family:var(--font);font-size:.85em;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;}
+.bo-cit {display:block;margin:13px 0;padding:7px 15px;border-left:3px solid var(--accentClr);background:color-mix(in srgb,var(--accentClr) 6%,transparent);font-family:Georgia,serif;font-style:italic;color:var(--textColor);line-height:1.8;}
+
+/* 06.6 — DIALOGUES COLORÉS : TEINTES DE TEST */
+.bo-dv {font-weight:700;color:color-mix(in srgb,#32b276 60%,var(--textColor));}
+.bo-dj {font-weight:700;color:color-mix(in srgb,#e3b83c 45%,var(--textColor));}
+.bo-db {font-weight:700;color:color-mix(in srgb,#468fdd 65%,var(--textColor));}
+.bo-dr {font-weight:700;color:color-mix(in srgb,#cf505f 70%,var(--textColor));}
