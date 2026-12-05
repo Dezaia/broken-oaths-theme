@@ -158,3 +158,8 @@
   .bo-presa-player-heading .bp-name {font-size:23px;}
   .bo-presa-player-body {padding:16px 17px 4px;}
   .bo-presa-player-grid {grid-template-columns:1fr;}
+
+/* FICHE NARRATIVE — GRANDE IMAGE */
+.bo-fiche-illustration {display:block;width:min(100%,max(75%,750px));max-width:100%;height:auto;margin:25px auto;border:1px solid var(--fiche-accent);padding:4px;background:var(--neutralDark);box-sizing:border-box;}
+.bo-fiche-illustration img {display:block;width:100%;height:auto;max-height:none;object-fit:initial;border:0;border-radius:0;}
+@media(max-width:600px){.bo-fiche-illustration{width:100%;margin:20px auto;padding:3px;}}
