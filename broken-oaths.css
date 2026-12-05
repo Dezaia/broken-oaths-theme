@@ -1,4 +1,10 @@
-/* 01 — FICHES NARRATIVES (classique + tiroirs) */
+/* ============================================================
+   BROKEN OATHS — FICHES & ANNEXES
+   CSS partagé : à héberger dans broken-oaths.css sur GitHub
+   Format : une règle par ligne. Variables issues du thème.
+   ============================================================ */
+
+/* 01 — SOCLE DES FICHES NARRATIVES : CLASSIQUES ET ANNEXES */
 .bo-fiche {--fiche-accent:var(--accentClr);--fiche-paper:var(--neutral);--fiche-ink:var(--textColor);position:relative;isolation:isolate;width:100%;margin:0 auto 10px;box-sizing:border-box;background:var(--fiche-paper);color:var(--fiche-ink);border:1px solid var(--neutralDarker);font-family:var(--font);overflow:hidden;}
 .bo-fiche * {box-sizing:border-box;}
 .bo-fiche-paper {position:absolute;inset:0;background-image:var(--bodytexture2);background-position:center;background-size:unset;background-repeat:repeat;opacity:.34;pointer-events:none;z-index:-1;}
@@ -20,6 +26,8 @@
 .bo-fiche-content h3 {font-family:var(--font);font-size:var(--medium-size);font-weight:600;letter-spacing:1px;color:var(--fiche-ink);margin:16px 0 8px;}
 .bo-fiche-content img {max-width:100%;height:auto;}
 .bo-fiche-dropcap {display:inline-block;vertical-align:baseline;position:relative;top:3px;float:none!important;font-family:var(--fontspecial),Georgia,serif!important;font-size:46px!important;font-weight:normal;line-height:.75!important;color:var(--fiche-accent);margin:0 5px 0 0;padding:0;}
+
+/* 02 — TIROIRS : FICHES NARRATIVES À RECENSEMENTS */
 .bo-fiche-registers {position:relative;margin:22px 0 0;border-top:3px solid var(--fiche-accent);}
 .bo-fiche-registers-title {padding:17px 25px 9px;text-align:center;font-family:var(--fontspecial),Georgia,serif;font-size:24px;color:var(--fiche-accent);font-weight:normal;}
 .bo-fiche-registers-subtitle {text-align:center;font-family:var(--font);font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--fiche-ink);opacity:.65;margin-bottom:16px;}
@@ -43,6 +51,8 @@
 .bo-fiche-accordion-content p:last-child {margin-bottom:0;}
 .bo-fiche-code-label {display:block;margin:15px 0 6px;font-family:var(--font);font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--fiche-accent);}
 .bo-fiche-code {display:block;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;padding:14px 16px;margin:6px 0 17px;border-left:3px solid var(--fiche-accent);background:var(--neutralDark);color:var(--fiche-ink);font-family:Consolas,monospace;font-size:12px;line-height:1.6;text-align:left;}
+
+/* 03 — PIED DES FICHES ET VARIANTE SOMBRE */
 .bo-fiche-footer {position:relative;display:flex;align-items:center;justify-content:center;gap:14px;margin:17px 42px 15px;padding-top:10px;border-top:1px solid var(--neutralDarker);font-family:var(--font);font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--fiche-accent);text-align:center;}
 .bo-fiche-footer .bo-fiche-star {font-size:15px;letter-spacing:0;}
 [data-color-scheme="dark"] .bo-fiche {--fiche-paper:var(--neutralDark);}
@@ -52,24 +62,8 @@
 [data-color-scheme="dark"] .bo-fiche-title {text-shadow:none;}
 [data-color-scheme="dark"] .bo-fiche-accordion {background:var(--neutralDarker);}
 [data-color-scheme="dark"] .bo-fiche-code {background:var(--neutralDarker);}
-@media(max-width:600px) {
-  .bo-fiche-head {padding:22px 18px 19px;}
-  .bo-fiche-title {font-size:29px;}
-  .bo-fiche-eyebrow {font-size:9px;letter-spacing:2px;}
-  .bo-fiche-content {padding:15px 22px 8px;}
-  .bo-fiche-chapter {gap:7px;}
-  .bo-fiche-chapter-label {max-width:82%;}
-  .bo-fiche-chapter-initial {font-size:31px;}
-  .bo-fiche-chapter-rest {font-size:19px;}
-  .bo-fiche-chapter-line {height:2px;}
-  .bo-fiche-dropcap {font-size:40px!important;}
-  .bo-fiche-registers-title {font-size:21px;}
-  .bo-fiche-accordion summary {padding:13px 15px;font-size:19px;}
-  .bo-fiche-accordion-content {padding:16px;}
-  .bo-fiche-footer {margin:16px 22px 14px;font-size:9px;letter-spacing:2px;}
-  .bo-fiche-divider {width:80%;}
-}
-/* 02 — FICHE DE PRESENTATION */
+
+/* 04 — FICHE DE PRÉSENTATION : IDENTITÉ, PORTRAIT, CHRONOLOGIE */
 .bo-presa {--bp-accent:var(--accentClr);--bp-paper:var(--neutral);--bp-text:var(--textColor);position:relative;isolation:isolate;width:100%;margin:0 auto 10px;background:var(--bp-paper);color:var(--bp-text);border:1px solid var(--neutralDarker);font-family:var(--font);box-sizing:border-box;overflow:hidden;}
 .bo-presa * {box-sizing:border-box;}
 .bo-presa-paper {position:absolute;inset:0;background-image:var(--bodytexture2);background-position:center;background-repeat:repeat;background-size:unset;opacity:.3;z-index:-1;pointer-events:none;}
@@ -100,10 +94,14 @@
 .bo-presa-chrono-entry::before {content:"";position:absolute;top:7px;left:-5px;width:8px;height:8px;background:var(--bp-accent);border:2px solid var(--neutralDark);border-radius:50%;}
 .bo-presa-chrono-date {display:block;font-family:var(--fontspecial),Georgia,serif;font-size:24px;color:var(--bp-accent);line-height:1.15;margin-bottom:5px;}
 .bo-presa-chrono-text {display:block;font-family:var(--font);font-size:var(--normal-size);line-height:1.65;text-align:justify;overflow-wrap:anywhere;}
+
+/* 05 — FICHE DE PRÉSENTATION : DEUX GIFS (BASE LARGE) */
 .bo-presa-gifs {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:18px 28px 15px;}
 .bo-presa-gif {position:relative;min-width:0;height:125px;padding:5px;border:1px solid var(--neutralDarker);background:var(--neutralDark);}
 .bo-presa-gif img {display:block;width:100%;height:100%;object-fit:cover;border:0;border-radius:0;}
 .bo-presa-gif::after {content:"";position:absolute;inset:2px;border:1px solid var(--bp-accent);opacity:.35;pointer-events:none;}
+
+/* 06 — FICHE DE PRÉSENTATION : INFORMATIONS JOUEUR ET RECENSEMENTS */
 .bo-presa-player {position:relative;padding:0 28px 25px;}
 .bo-presa-player-heading {display:flex;align-items:center;gap:12px;margin:11px 0 15px;color:var(--bp-accent);}
 .bo-presa-player-heading .bp-symbol {font-family:Georgia,serif;font-size:15px;}
@@ -142,6 +140,38 @@
 [data-color-scheme="dark"] .bo-presa-chrono-entry::before {border-color:var(--neutralDarker);}
 [data-color-scheme="dark"] .bo-presa-drawer,[data-color-scheme="dark"] .bo-presa-gif,[data-color-scheme="dark"] .bo-presa-code {background:var(--neutralDarker);}
 
+/* 07 — IMAGES : ILLUSTRATION UNIQUE PLEINE LARGEUR DU TEXTE */
+.bo-fiche-content img.bo-fiche-illustration {display:block!important;width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important;margin:20px auto 15px!important;padding:0!important;border:4px solid var(--fiche-accent)!important;box-sizing:border-box;object-fit:contain!important;border-radius:0!important;outline:1.5px solid var(--neutralDarker);outline-offset:-10px;}
+
+/* 08 — IMAGES : DEUX GIFS COMPACTS (75 % EN PRÉSENTATION) */
+.bo-presa-gifs.bo-gifs-compact {width:75%;max-width:100%;margin:0 auto;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:18px 0 15px;}
+
+/* 09 — IMAGES : DUO PLEINE LARGEUR (100 % POUR ANNEXES) */
+.bo-duo-images {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:100%;max-width:100%;margin:22px auto 18px;padding:0;box-sizing:border-box;}
+.bo-duo-image {position:relative;min-width:0;overflow:hidden;border:4px solid var(--accentClr);box-sizing:border-box;}
+.bo-duo-image::after {content:"";position:absolute;inset:5px;border:1.5px solid var(--neutralDarker);pointer-events:none;}
+.bo-duo-image img {display:block!important;width:100%!important;max-width:100%!important;height:125px!important;object-fit:cover!important;object-position:center;border:0!important;border-radius:0!important;}
+
+/* 10 — RESPONSIVE : FICHES NARRATIVES */
+@media(max-width:600px) {
+  .bo-fiche-head {padding:22px 18px 19px;}
+  .bo-fiche-title {font-size:29px;}
+  .bo-fiche-eyebrow {font-size:9px;letter-spacing:2px;}
+  .bo-fiche-content {padding:15px 22px 8px;}
+  .bo-fiche-chapter {gap:7px;}
+  .bo-fiche-chapter-label {max-width:82%;}
+  .bo-fiche-chapter-initial {font-size:31px;}
+  .bo-fiche-chapter-rest {font-size:19px;}
+  .bo-fiche-chapter-line {height:2px;}
+  .bo-fiche-dropcap {font-size:40px!important;}
+  .bo-fiche-registers-title {font-size:21px;}
+  .bo-fiche-accordion summary {padding:13px 15px;font-size:19px;}
+  .bo-fiche-accordion-content {padding:16px;}
+  .bo-fiche-footer {margin:16px 22px 14px;font-size:9px;letter-spacing:2px;}
+  .bo-fiche-divider {width:80%;}
+}
+
+/* 11 — RESPONSIVE : FICHES DE PRÉSENTATION */
 @media(max-width:650px) {
   .bo-presa-head {padding:21px 16px 19px;}
   .bo-presa-title {font-size:29px;}
@@ -160,11 +190,3 @@
   .bo-presa-player-body {padding:16px 17px 4px;}
   .bo-presa-player-grid {grid-template-columns:1fr;}
 }
-
-/* 03 — FICHE NARRATIVE : ILLUSTRATION À DOUBLE CONTOUR */
-.bo-fiche-content img.bo-fiche-illustration {display:block!important;width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important;margin:20px auto 15px!important;padding:0!important;border:4px solid var(--fiche-accent)!important;box-sizing:border-box;object-fit:contain!important;border-radius:0!important;outline:1.5px solid var(--neutralDarker);outline-offset:-10px;}
-@media(max-width:600px){.bo-fiche-content img.bo-fiche-illustration {margin:15px auto 12px!important;}}
-
-/* DEUX IMAGES — VARIANTE COMPACTE À 75 % */
-.bo-presa-gifs.bo-gifs-compact {width:75%;max-width:100%;margin:0 auto;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:18px 0 15px;}
-@media(max-width:600px){.bo-presa-gifs.bo-gifs-compact {width:90%;gap:10px;padding:15px 0 13px;}}
