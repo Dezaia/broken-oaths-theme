@@ -161,10 +161,7 @@
   .bo-presa-player-grid {grid-template-columns:1fr;}
 }
 
-/* 03 — FICHE NARRATIVE : ILLUSTRATION */
-.bo-fiche-content img.bo-fiche-illustration {display:block!important;width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important;margin:20px auto 8px!important;padding:0!important;border:1px solid var(--fiche-accent)!important;box-sizing:border-box;object-fit:contain!important;border-radius:0!important;}
-.bo-fiche-content img.bo-fiche-illustration + p {margin-top:0!important;}
 
-@media(max-width:600px) {
-  .bo-fiche-content img.bo-fiche-illustration {margin:15px auto 8px!important;}
-}
+/* 03 — FICHE NARRATIVE : ILLUSTRATION À DOUBLE CONTOUR */
+.bo-fiche-content img.bo-fiche-illustration {display:block!important;width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important;margin:20px auto 15px!important;padding:0!important;border:4px solid var(--fiche-accent)!important;box-sizing:border-box;object-fit:contain!important;border-radius:0!important;outline:1.5px solid var(--neutralDarker);outline-offset:-10px;}
+@media(max-width:600px){.bo-fiche-content img.bo-fiche-illustration {margin:15px auto 12px!important;}}
