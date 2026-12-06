@@ -79,9 +79,9 @@
 .bo-presa-field {margin:0 0 15px;line-height:1.55;}
 .bo-presa-field-label {display:block;font-family:var(--font);font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--bp-accent);margin-bottom:3px;}
 .bo-presa-field-value {display:block;font-family:var(--font);font-size:var(--normal-size);color:var(--bp-text);overflow-wrap:anywhere;}
-.bo-presa-avatar {position:relative;width:200px;height:320px;min-width:0;align-self:start;overflow:hidden;background:var(--neutralDarker);border:4px solid var(--bp-accent);}
+.bo-presa-avatar {position:relative;width:200px;height:320px;min-width:0;align-self:start;overflow:hidden;background:var(--neutralDarker);border:4px solid var(--bp-accent);border-radius:25px 5px 25px 5px;}
 .bo-presa-avatar img {display:block;width:100%;height:100%;object-fit:cover;object-position:center top;border:0;border-radius:0;}
-.bo-presa-avatar::after {content:"";position:absolute;inset:5px;border:1.5px solid var(--neutralDarker);pointer-events:none;z-index:2;}
+.bo-presa-avatar::after {content:"";position:absolute;inset:0;background:var(--neutralDarker);opacity:.35;pointer-events:none;z-index:2;-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20200%20320%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M28%209%20H189%20Q191%209%20191%2011%20V292%20Q191%20311%20172%20311%20H11%20Q9%20311%209%20309%20V28%20Q9%209%2028%209%20Z%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%221.5%22%2F%3E%3C%2Fsvg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20200%20320%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M28%209%20H189%20Q191%209%20191%2011%20V292%20Q191%20311%20172%20311%20H11%20Q9%20311%209%20309%20V28%20Q9%209%2028%209%20Z%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%221.5%22%2F%3E%3C%2Fsvg%3E");-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;}
 .bo-presa-section {padding:9px 28px 0;}
 .bo-presa-section-heading {display:flex;align-items:center;gap:12px;margin:12px 0 14px;color:var(--bp-accent);}
 .bo-presa-section-heading .bp-symbol {font-family:Georgia,serif;font-size:15px;}
@@ -95,9 +95,9 @@
 
 /* 05 — PRÉSENTATION : DUO DE GIFS CLASSIQUE */
 .bo-presa-gifs {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:18px 28px 15px;}
-.bo-presa-gif {position:relative;min-width:0;height:125px;padding:5px;border:1px solid var(--neutralDarker);background:var(--neutralDark);}
+.bo-presa-gif {position:relative;min-width:0;height:125px;padding:5px;border:1px solid var(--neutralDarker);border-radius:10px 3px 10px 3px;overflow:hidden;background:var(--neutralDark);}
 .bo-presa-gif img {display:block;width:100%;height:100%;object-fit:cover;border:0;border-radius:0;}
-.bo-presa-gif::after {content:"";position:absolute;inset:2px;border:1px solid var(--bp-accent);opacity:.35;pointer-events:none;}
+.bo-presa-gif::after {content:"";position:absolute;inset:0;background:var(--bp-accent);opacity:.35;pointer-events:none;-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20250%20125%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M17%207%20H241%20Q243%207%20243%209%20V108%20Q243%20118%20233%20118%20H9%20Q7%20118%207%20116%20V17%20Q7%207%2017%207%20Z%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%221.5%22%2F%3E%3C%2Fsvg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20250%20125%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M17%207%20H241%20Q243%207%20243%209%20V108%20Q243%20118%20233%20118%20H9%20Q7%20118%207%20116%20V17%20Q7%207%2017%207%20Z%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%221.5%22%2F%3E%3C%2Fsvg%3E");-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;}
 
 /* 06 — PRÉSENTATION : JOUEUR, TIROIR ET THÈME SOMBRE */
 .bo-presa-player {position:relative;padding:0 28px 25px;}
@@ -139,15 +139,22 @@
 [data-color-scheme="dark"] .bo-presa-drawer,[data-color-scheme="dark"] .bo-presa-gif,[data-color-scheme="dark"] .bo-presa-code {background:var(--neutralDarker);}
 
 /* 07 — IMAGES : ILLUSTRATION UNIQUE (500 PX MAXIMUM) */
-.bo-fiche-content img.bo-fiche-illustration {display:block!important;width:auto!important;max-width:min(100%,500px)!important;height:auto!important;max-height:none!important;margin:20px auto 15px!important;padding:0!important;border:4px solid var(--accentClr)!important;box-sizing:border-box;object-fit:contain!important;border-radius:0!important;outline:1.5px solid var(--neutralDarker);outline-offset:-10px;}
+.bo-fiche-content img.bo-fiche-illustration {display:block!important;width:auto!important;max-width:min(100%,500px)!important;height:auto!important;max-height:none!important;margin:20px auto 15px!important;padding:0!important;border:4px solid var(--accentClr)!important;box-sizing:border-box;object-fit:contain!important;border-radius:18px 4px 18px 4px!important;outline:1.5px solid color-mix(in srgb,var(--neutralDarker) 35%,transparent)!important;outline-offset:-10px!important;}
+
+
+/* 07.1 — GRANDE ILLUSTRATION : LISERÉ SVG ADAPTATIF (NAVIGATEURS COMPATIBLES) */
+@supports (anchor-name: --bo-illustration) and (position-anchor: --bo-illustration) {
+.bo-fiche-content img.bo-fiche-illustration {anchor-name:--bo-illustration;outline:none!important;}
+.bo-fiche-content:has(img.bo-fiche-illustration)::after {content:"";position:absolute;position-anchor:--bo-illustration;top:anchor(top);left:anchor(left);width:anchor-size(width);height:anchor-size(height);z-index:2;pointer-events:none;background:var(--neutralDarker);opacity:.35;-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20500%20260%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M25%209%20H489%20Q491%209%20491%2011%20V235%20Q491%20251%20475%20251%20H11%20Q9%20251%209%20249%20V25%20Q9%209%2025%209%20Z%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%221.5%22%2F%3E%3C%2Fsvg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20500%20260%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M25%209%20H489%20Q491%209%20491%2011%20V235%20Q491%20251%20475%20251%20H11%20Q9%20251%209%20249%20V25%20Q9%209%2025%209%20Z%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%221.5%22%2F%3E%3C%2Fsvg%3E");-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;}
+}
 
 /* 08 — IMAGES : DUO COMPACT DE PRÉSENTATION */
 .bo-presa-gifs.bo-gifs-compact {width:75%;max-width:100%;margin:0 auto;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:18px 0 15px;}
 
 /* 09 — IMAGES : DUO POUR ANNEXES */
 .bo-duo-images {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:100%;max-width:100%;margin:22px auto 18px;padding:0;box-sizing:border-box;}
-.bo-duo-image {position:relative;min-width:0;overflow:hidden;border:4px solid var(--accentClr);box-sizing:border-box;}
-.bo-duo-image::after {content:"";position:absolute;inset:5px;border:1.5px solid var(--neutralDarker);pointer-events:none;}
+.bo-duo-image {position:relative;min-width:0;overflow:hidden;border:4px solid var(--accentClr);border-radius:10px 3px 10px 3px;box-sizing:border-box;}
+.bo-duo-image::after {content:"";position:absolute;inset:0;background:var(--neutralDarker);opacity:.35;pointer-events:none;z-index:2;-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20250%20125%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M17%207%20H241%20Q243%207%20243%209%20V108%20Q243%20118%20233%20118%20H9%20Q7%20118%207%20116%20V17%20Q7%207%2017%207%20Z%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%221.5%22%2F%3E%3C%2Fsvg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20250%20125%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M17%207%20H241%20Q243%207%20243%209%20V108%20Q243%20118%20233%20118%20H9%20Q7%20118%207%20116%20V17%20Q7%207%2017%207%20Z%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%221.5%22%2F%3E%3C%2Fsvg%3E");-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;}
 .bo-duo-image img {display:block!important;width:100%!important;max-width:100%!important;height:125px!important;object-fit:cover!important;object-position:center;border:0!important;border-radius:0!important;}
 
 /* 10 — MOBILE : FICHES NARRATIVES */
@@ -235,7 +242,7 @@
 /* 15 — IMAGES : TRIPTYQUE DE GIFS */
 .bo-triptych {width:90%;max-width:100%;margin:20px auto;text-align:center;box-sizing:border-box;}
 .bo-triptych-images {display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;}
-.bo-triptych-images img {display:block;width:auto;max-width:100%;height:auto;max-height:100px;border:3px solid var(--accentClr);outline:1px solid var(--neutralDarker);outline-offset:-7px;box-sizing:border-box;}
+.bo-triptych-images img {display:block;width:auto;max-width:100%;height:auto;max-height:100px;border:3px solid var(--accentClr);border-radius:10px 3px 10px 3px;outline:1.5px solid color-mix(in srgb,var(--neutralDarker) 35%,transparent);outline-offset:-7px;box-sizing:border-box;}
 
 /* 15.1 — ORNEMENT FACULTATIF */
 .bo-triptych-ornament {display:flex;align-items:center;justify-content:center;gap:12px;width:65%;margin:0 auto 14px;color:var(--accentClr);}
