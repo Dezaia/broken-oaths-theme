@@ -140,7 +140,8 @@
 [data-color-scheme="dark"] .bo-presa-drawer,[data-color-scheme="dark"] .bo-presa-gif,[data-color-scheme="dark"] .bo-presa-code {background:var(--neutralDarker);}
 
 /* 07 — IMAGES : ILLUSTRATION UNIQUE PLEINE LARGEUR DU TEXTE */
-.bo-fiche-content img.bo-fiche-illustration {width:auto!important;max-width:min(100%,500px)!important;height:auto!important;margin:20px auto 15px!important;}
+.bo-fiche-content img.bo-fiche-illustration {display:block!important;width:auto!important;max-width:min(100%,500px)!important;height:auto!important;max-height:none!important;margin:20px auto 15px!important;padding:0!important;border:4px solid var(--accentClr)!important;box-sizing:border-box;object-fit:contain!important;border-radius:0!important;outline:1.5px solid var(--neutralDarker);outline-offset:-10px;}
+
 /* 08 — IMAGES : DEUX GIFS COMPACTS (75 % EN PRÉSENTATION) */
 .bo-presa-gifs.bo-gifs-compact {width:75%;max-width:100%;margin:0 auto;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:18px 0 15px;}
 
