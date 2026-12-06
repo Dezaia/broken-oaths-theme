@@ -140,8 +140,7 @@
 [data-color-scheme="dark"] .bo-presa-drawer,[data-color-scheme="dark"] .bo-presa-gif,[data-color-scheme="dark"] .bo-presa-code {background:var(--neutralDarker);}
 
 /* 07 — IMAGES : ILLUSTRATION UNIQUE PLEINE LARGEUR DU TEXTE */
-.bo-fiche-content img.bo-fiche-illustration {display:block!important;width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important;margin:20px auto 15px!important;padding:0!important;border:4px solid var(--fiche-accent)!important;box-sizing:border-box;object-fit:contain!important;border-radius:0!important;outline:1.5px solid var(--neutralDarker);outline-offset:-10px;}
-
+.bo-fiche-content img.bo-fiche-illustration {width:auto!important;max-width:min(100%,500px)!important;height:auto!important;margin:20px auto 15px!important;}
 /* 08 — IMAGES : DEUX GIFS COMPACTS (75 % EN PRÉSENTATION) */
 .bo-presa-gifs.bo-gifs-compact {width:75%;max-width:100%;margin:0 auto;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:18px 0 15px;}
 
@@ -229,3 +228,16 @@
 .bo-db {font-weight:700;color:var(--pnj);}
 .bo-dr {font-weight:700;color:var(--humain);}
 [data-color-scheme="dark"] .bo-dr {color:color-mix(in srgb,var(--humain) 65%,#d94444 35%);}
+
+/* 19 — TRIPTYQUE DE GIFS : BASE COMMUNE */
+.bo-triptych {width:90%;max-width:100%;margin:20px auto;text-align:center;box-sizing:border-box;}
+.bo-triptych-images {display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;}
+.bo-triptych-images img {display:block;width:auto;max-width:100%;height:auto;max-height:100px;border:3px solid var(--accentClr);outline:1px solid var(--neutralDarker);outline-offset:-7px;box-sizing:border-box;}
+
+/* 19.1 — ORNEMENT FACULTATIF AU-DESSUS */
+.bo-triptych-ornament {display:flex;align-items:center;justify-content:center;gap:12px;width:65%;margin:0 auto 14px;color:var(--accentClr);}
+.bo-triptych-ornament span:first-child,.bo-triptych-ornament span:last-child {flex:1;height:1px;background:currentColor;opacity:.5;}
+.bo-triptych-ornament span:nth-child(2) {font-size:15px;}
+
+/* 19.2 — ADAPTATION MOBILE */
+@media(max-width:600px){.bo-triptych{width:100%;margin:16px auto;}.bo-triptych-images{gap:6px;}.bo-triptych-images img{max-height:85px;}.bo-triptych-ornament{width:80%;margin-bottom:12px;}}
