@@ -229,3 +229,4 @@
 .bo-dj {font-weight:700;color:var(--nain);}
 .bo-db {font-weight:700;color:var(--pnj);}
 .bo-dr {font-weight:700;color:var(--humain);}
+[data-color-scheme="dark"] .bo-dr {color:color-mix(in srgb,var(--humain) 65%,#d94444 35%);}
