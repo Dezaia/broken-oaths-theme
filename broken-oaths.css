@@ -299,3 +299,34 @@
 .bo-link-no-avatar .bo-link-name {display:block;}
 .bo-link-no-avatar .bo-link-text {display:block;max-height:150px;overflow-y:auto;}
 @media(max-width:480px){.bo-link.bo-link-no-avatar{margin:15px 14px;}}
+
+/* 17 — PV & SCÉNARIOS : INFORMATIONS SIMPLIFIÉES (SANS MODIFIER LES ANCIENNES FICHES) */
+.bo-presa .bo-pv-info {font-family:var(--font);font-size:var(--normal-size);line-height:1.9;overflow-wrap:anywhere;}
+.bo-presa .bo-pv-info b {font-weight:600;color:var(--bp-accent);font-size:10px;letter-spacing:1px;text-transform:uppercase;}
+
+/* 17.1 — HISTOIRE LIBRE DANS LE BLOC DÉFILANT EXISTANT */
+.bo-presa .bo-pv-story {font-family:var(--font);font-size:var(--normal-size);line-height:1.7;text-align:justify;white-space:pre-line;overflow-wrap:anywhere;}
+.bo-presa .bo-pv-story p {margin:0 0 15px;}
+.bo-presa .bo-pv-story p:last-child {margin-bottom:0;}
+
+/* 17.2 — FACECLAIM ET DISPONIBILITÉ SOUS LE NOM */
+.bo-presa .bo-pv-meta {margin:12px 0 0;font-family:var(--font);font-size:11px;line-height:1.5;letter-spacing:1px;color:var(--bp-text);}
+
+/* 17.3 — TIROIRS SIMPLIFIÉS : ÉTOILE ET BOUTON GÉNÉRÉS PAR LE CSS */
+.bo-presa .bo-presa-drawers > details:not(.bo-presa-drawer) {position:relative;margin:0;background:var(--neutralDark);border-bottom:1px solid var(--neutralDarker);}
+.bo-presa .bo-presa-drawers > details:not(.bo-presa-drawer) > summary {display:flex!important;align-items:center;gap:12px;list-style:none!important;cursor:pointer;margin:0;padding:15px 25px;font-family:var(--fontspecial),Georgia,serif;font-size:23px;font-weight:normal;line-height:1.2;color:var(--bp-accent);user-select:none;}
+.bo-presa .bo-presa-drawers > details:not(.bo-presa-drawer) > summary::-webkit-details-marker {display:none;}
+.bo-presa .bo-presa-drawers > details:not(.bo-presa-drawer) > summary::marker {content:"";}
+.bo-presa .bo-presa-drawers > details:not(.bo-presa-drawer) > summary::before {content:"❈";flex:none;font-family:Georgia,serif;font-size:13px;}
+.bo-presa .bo-presa-drawers > details:not(.bo-presa-drawer) > summary::after {content:"+";display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;margin-left:auto;border:1px solid var(--bp-accent);font-family:Georgia,serif;font-size:18px;line-height:1;}
+.bo-presa .bo-presa-drawers > details:not(.bo-presa-drawer)[open] > summary::after {content:"−";}
+.bo-presa .bo-presa-drawers > details:not(.bo-presa-drawer) > summary:hover {background:color-mix(in srgb,var(--bp-accent) 8%,transparent);}
+.bo-presa .bo-presa-drawers > details:not(.bo-presa-drawer)[open] > summary {background:color-mix(in srgb,var(--bp-accent) 7%,transparent);border-bottom:1px solid var(--neutralDarker);}
+.bo-presa .bo-presa-drawers > details:not(.bo-presa-drawer) > div {padding:19px 28px 22px;background:var(--bp-paper);color:var(--bp-text);font-family:var(--font);font-size:var(--normal-size);line-height:1.7;}
+[data-color-scheme="dark"] .bo-presa .bo-presa-drawers > details:not(.bo-presa-drawer) {background:var(--neutralDarker);}
+
+/* 17.4 — SÉPARATION ENTRE LES ATTENTES ET LES TIROIRS (ANCIENS ET NOUVEAUX) */
+.bo-presa .bo-presa-section + .bo-presa-drawers {margin-top:15px;}
+
+/* 17.5 — MOBILE */
+@media(max-width:600px){.bo-presa .bo-presa-drawers > details:not(.bo-presa-drawer) > summary{padding:13px 15px;font-size:20px;}.bo-presa .bo-presa-drawers > details:not(.bo-presa-drawer) > div{padding:16px;}}
