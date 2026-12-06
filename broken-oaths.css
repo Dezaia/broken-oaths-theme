@@ -224,8 +224,8 @@
 .bo-sc {display:inline-block;padding:3px 9px;border:1px solid var(--accentClr);background:var(--neutralDark);color:var(--accentClr);font-family:var(--font);font-size:.85em;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;}
 .bo-cit {display:block;margin:13px 0;padding:7px 15px;border-left:3px solid var(--accentClr);background:color-mix(in srgb,var(--accentClr) 6%,transparent);font-family:Georgia,serif;font-style:italic;color:var(--textColor);line-height:1.8;}
 
-/* 18 — DIALOGUES COLORÉS : COULEURS DES GROUPES */
+/* 18 — DIALOGUES COLORÉS : COULEURS DES PEUPLES */
 .bo-dv {font-weight:700;color:var(--elfe);}
-.bo-dj {font-weight:700;color:var(--pnj);}
-.bo-db {font-weight:700;color:var(--humain);}
-.bo-dr {font-weight:700;color:var(--nain);}
+.bo-dj {font-weight:700;color:var(--nain);}
+.bo-db {font-weight:700;color:var(--pnj);}
+.bo-dr {font-weight:700;color:var(--humain);}
