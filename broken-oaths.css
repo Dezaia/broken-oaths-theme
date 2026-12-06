@@ -245,8 +245,9 @@
 /* 15.2 — ADAPTATION MOBILE */
 @media(max-width:600px){.bo-triptych{width:100%;margin:16px auto;}.bo-triptych-images{gap:6px;}.bo-triptych-images img{max-height:85px;}.bo-triptych-ornament{width:80%;margin-bottom:12px;}}
 
+
 /* 16 — FICHE DE LIENS : STRUCTURE ET EN-TÊTE */
-.bo-links {--fiche-accent:var(--accentClr);position:relative;width:100%;margin:0 auto 10px;background:var(--neutral);background-image:var(--bodytexture2);border:1px solid var(--neutralDarker);box-sizing:border-box;font-family:var(--font);color:var(--textColor);overflow:hidden;}
+.bo-links {--fiche-accent:var(--accentClr);position:relative;width:100%;margin:0 auto 10px;background:var(--neutral);background-image:linear-gradient(color-mix(in srgb,var(--neutral) 66%,transparent),color-mix(in srgb,var(--neutral) 66%,transparent)),var(--bodytexture2);border:1px solid var(--neutralDarker);box-sizing:border-box;font-family:var(--font);color:var(--textColor);overflow:hidden;}
 .bo-links .bo-fiche-head {padding:15px 25px 16px;}
 .bo-links .bo-fiche-crown {font-size:15px;margin-bottom:6px;}
 .bo-links .bo-fiche-eyebrow {font-size:9px;margin-bottom:5px;}
@@ -260,7 +261,7 @@
 .bo-link-avatar {grid-row:1/3;grid-column:1;display:block;width:94px;height:150px;object-fit:cover;object-position:center top;border:3px solid var(--accentClr);border-radius:25px 5px 25px 5px;box-sizing:border-box;}
 
 /* 16.3 — DOUBLE LISERÉ SVG INTÉRIEUR */
-.bo-link::before {content:"";position:absolute;top:0;left:0;width:94px;height:150px;z-index:2;pointer-events:none;background:var(--neutralDarker);-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 94 150'%3E%3Cpath d='M26 7 H85 Q87 7 87 9 V124 Q87 143 68 143 H9 Q7 143 7 141 V26 Q7 7 26 7 Z' fill='none' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 94 150'%3E%3Cpath d='M26 7 H85 Q87 7 87 9 V124 Q87 143 68 143 H9 Q7 143 7 141 V26 Q7 7 26 7 Z' fill='none' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E");-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;}
+.bo-link:has(> .bo-link-avatar)::before {content:"";position:absolute;top:0;left:0;width:94px;height:150px;z-index:2;pointer-events:none;background:var(--neutralDarker);-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 94 150'%3E%3Cpath d='M26 7 H85 Q87 7 87 9 V124 Q87 143 68 143 H9 Q7 143 7 141 V26 Q7 7 26 7 Z' fill='none' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 94 150'%3E%3Cpath d='M26 7 H85 Q87 7 87 9 V124 Q87 143 68 143 H9 Q7 143 7 141 V26 Q7 7 26 7 Z' fill='none' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E");-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;}
 
 /* 16.4 — PSEUDO ET DOUBLE FILET HORIZONTAL */
 .bo-link-name {grid-row:1;grid-column:2;position:relative;min-width:0;padding:7px 12px 12px;text-align:center;font-family:var(--fontspecial),Georgia,serif;font-size:23px;line-height:1.2;color:var(--accentClr);font-weight:700;background:color-mix(in srgb,var(--neutralDark) 70%,var(--neutralDarker) 30%);border-bottom:1px solid var(--accentClr);overflow-wrap:anywhere;}
@@ -271,6 +272,7 @@
 .bo-link-text .bo-gs {font-size:1.15em;}
 
 /* 16.6 — THÈME SOMBRE */
+[data-color-scheme="dark"] .bo-links {background-image:linear-gradient(color-mix(in srgb,var(--neutralDark) 80%,transparent),color-mix(in srgb,var(--neutralDark) 80%,transparent)),var(--bodytexture2);}
 [data-color-scheme="dark"] .bo-links .bo-link-name {background:var(--neutralDarker);}
 
 /* 16.7 — ADAPTATION MOBILE */
@@ -279,7 +281,14 @@
 .bo-links .bo-fiche-title {font-size:25px;}
 .bo-link {grid-template-columns:75px minmax(0,1fr);column-gap:10px;height:120px;margin:15px 14px;}
 .bo-link-avatar {width:75px;height:120px;}
-.bo-link::before {width:75px;height:120px;}
+.bo-link:has(> .bo-link-avatar)::before {width:75px;height:120px;}
 .bo-link-name {font-size:18px;padding:6px 8px 11px;}
 .bo-link-text {padding:8px 10px;}
 }
+
+/* 16.8 — LIENS SANS AVATAR : HAUTEUR AUTOMATIQUE */
+.bo-link.bo-link-no-avatar {display:block;height:auto;min-height:0;margin:20px 25px;}
+.bo-link-no-avatar::before {content:none;}
+.bo-link-no-avatar .bo-link-name {display:block;}
+.bo-link-no-avatar .bo-link-text {display:block;max-height:150px;overflow-y:auto;}
+@media(max-width:480px){.bo-link.bo-link-no-avatar{margin:15px 14px;}}
