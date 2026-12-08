@@ -1,3 +1,4 @@
+
 /* BROKEN OATHS — CATALOGUE DES POSTES VACANTS */
 .bo-pvcat{position:relative;max-width:100%;margin:0 auto;border:1px solid var(--neutralDarker);background:var(--neutral);color:var(--textColor);font-family:var(--font);box-sizing:border-box;overflow:hidden;}
 .bo-pvcat *{box-sizing:border-box;}
@@ -45,3 +46,6 @@
 @media(max-width:1050px){.bo-pvcat-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
 @media(max-width:700px){.bo-pvcat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px;}.bo-pvcat-filters{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px;}.bo-pvcat-field:first-child{grid-column:span 2;}}
 @media(max-width:390px){.bo-pvcat-grid{grid-template-columns:1fr 1fr;gap:7px;padding:8px;}.bo-pvcat-name{font-size:16px;}.bo-pvcat-card-info{padding:8px 6px;}}
+
+/* Défilement interne : deux rangées */
+.bo-pvcat-grid{overflow-y:auto;overflow-x:hidden;align-content:start;scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:var(--accentClr) var(--neutralDark);}
