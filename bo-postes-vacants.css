@@ -49,3 +49,21 @@
 
 /* Défilement interne : deux rangées */
 .bo-pvcat-grid{overflow-y:auto;overflow-x:hidden;align-content:start;scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:var(--accentClr) var(--neutralDark);}
+
+/* V3 — retournement au clic uniquement */
+.bo-pvcat-flippable{perspective:1000px;overflow:visible;background:transparent;border:0;}
+.bo-pvcat-flip{position:relative;min-width:0;height:100%;transform-style:preserve-3d;transition:transform .55s ease;}
+.bo-pvcat-flipped .bo-pvcat-flip{transform:rotateY(180deg);}
+.bo-pvcat-front,.bo-pvcat-back{border:1px solid var(--neutralDarker);background:var(--neutralDark);backface-visibility:hidden;-webkit-backface-visibility:hidden;}
+.bo-pvcat-front{position:relative;min-height:100%;overflow:hidden;}
+.bo-pvcat-front .bo-pvcat-card-info{padding-bottom:14px;}
+.bo-pvcat-open{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;padding:0;cursor:pointer;}
+.bo-pvcat-back{position:absolute;inset:0;transform:rotateY(180deg);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--accentClr) var(--neutralDark);padding:12px 10px;text-align:center;cursor:pointer;isolation:isolate;}
+.bo-pvcat-back::before{content:'';position:absolute;inset:0;background:var(--bodytexture);opacity:.25;pointer-events:none;z-index:-1;}
+.bo-pvcat-back::after{content:'';position:absolute;inset:4px;border:1px solid var(--accentClr);opacity:.45;pointer-events:none;}
+.bo-pvcat-close{display:block;width:100%;margin:0 0 8px;padding:0;border:0;background:none;color:var(--accentClr);font-family:var(--fontspecial),Georgia,serif;font-size:19px;line-height:1.2;overflow-wrap:anywhere;cursor:pointer;}
+.bo-pvcat-back .bo-pvcat-role{margin-top:7px;}
+.bo-pvcat-back .bo-pvcat-detail-inner{text-align:left;}
+.bo-pvcat-open:focus-visible,.bo-pvcat-close:focus-visible{outline:2px solid var(--accentClr);outline-offset:-3px;}
+.bo-pvcat-flipped .bo-pvcat-front,.bo-pvcat-flippable:not(.bo-pvcat-flipped) .bo-pvcat-back{pointer-events:none;}
+@media(prefers-reduced-motion:reduce){.bo-pvcat-flip{transition:none;}}
