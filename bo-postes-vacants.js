@@ -145,7 +145,7 @@ function init(){
 
     field('Recherche libre',searchField);
 
-    var status=select('Disponibilité',['Libre','Réservé'],'Tous les statuts');
+    var status=select('Disponibilité',['Libre','Réservé','Pris'],'Tous les statuts');
     var realm=select('Royaume / territoire',optValues('realm'),'Tous les territoires');
     var race=select('Peuple',optValues('race'),'Tous les peuples');
     var age=select('Tranche d’âge',['0–19 ans','20–39 ans','40–59 ans','60 ans et +'],'Tous les âges');
