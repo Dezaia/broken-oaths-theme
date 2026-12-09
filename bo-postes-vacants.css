@@ -80,6 +80,9 @@
 @media(prefers-reduced-motion:reduce){.bo-pvcat-flip{transition:none;}}
 
 /* Statuts des postes vacants */
-.bo-pvcat-card[data-status="Libre"] .bo-pvcat-status{color:#52765b;border-color:#52765b;}
-.bo-pvcat-card[data-status="Réservé"] .bo-pvcat-status{color:#a68a50;border-color:#a68a50;}
-.bo-pvcat-card[data-status="Pris"] .bo-pvcat-status{color:var(--accentClr);border-color:var(--accentClr);}
+.bo-pvcat-card[data-status="Libre"] .bo-pvcat-status{color:var(--elfe);border-color:var(--elfe);}
+.bo-pvcat-card[data-status="Réservé"] .bo-pvcat-status{color:var(--nain);border-color:var(--nain);}
+.bo-pvcat-card[data-status="Pris"] .bo-pvcat-status{color:var(--humain);border-color:var(--humain);}
+
+/* Adaptation du rouge au mode sombre */
+[data-color-scheme="dark"] .bo-pvcat-card[data-status="Pris"] .bo-pvcat-status{color:color-mix(in srgb,var(--humain) 65%,#d94444 35%);border-color:currentColor;}
