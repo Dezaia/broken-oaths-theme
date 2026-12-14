@@ -1,0 +1,124 @@
+/* ==================================================
+   BROKEN OATHS — WOMBAT
+   ================================================== */
+
+/* 01 — OVERLAY ET POPUP */
+.wombat-overlay,.wombat-aside{position:fixed;inset:0;opacity:0;visibility:hidden;background:var(--neutral);}
+.wombat-overlay{z-index:990;transition:opacity .2s;}
+.wombat-overlay.open{opacity:.5;visibility:visible;}
+.wombat-aside{margin:auto;z-index:999;transition:.2s;width:94%;max-width:800px;height:max-content;max-height:92vh;max-height:92dvh;overflow:auto;border:5px solid var(--accentClr);border-radius:5px;box-shadow:var(--shadowBox);transform:translateX(-20%);}
+.wombat-aside.open{opacity:1;transform:none;visibility:visible;}
+.wombat-aside .container,.bo-full-profile{padding:10px;background:var(--neutral) var(--bodytexture2) repeat;}
+.wombat-aside .container{margin:0;border-radius:0;}
+.bo-full-profile{border:1px solid var(--neutralDarker);border-radius:5px;}
+
+/* 02 — IDENTITE ET HERALDIQUE */
+.wombat-identity{position:relative;display:flex;align-items:center;justify-content:center;gap:15px;min-height:110px;padding:12px 15px 12px 225px;background:var(--neutralDark);border-bottom:3px double var(--accentClr);border-radius:5px 5px 0 0;overflow:hidden;}
+.wombat-identity::before{content:"";position:absolute;inset:0;background:var(--bodytexture2) center repeat;opacity:.65;pointer-events:none;}
+[data-color-scheme="dark"] :is(.wombat-aside .container,.bo-full-profile),[data-color-scheme="dark"] .wombat-identity::before{background-image:var(--bodytexture);}
+.wombat-identity>*{position:relative;z-index:1;}
+.wombat-identity-text{flex:1;min-width:0;text-align:center;overflow-wrap:anywhere;}
+:is(.wombat-aside,.bo-full-profile) .page-title{display:block;height:auto;margin:0 0 6px;padding:0;background:none;font-weight:400;line-height:1.1;}
+.wombat-identity-text>strong{display:block;font-size:var(--little-size);font-weight:400;line-height:1.5;margin-top:2px;}
+.wombat-heraldry{flex:none;}
+.wombat-heraldry img{display:block;width:auto;height:auto;max-width:70px;max-height:80px;}
+.wombat-presence{margin-top:7px;font-size:10px;color:var(--accentClr);line-height:1.4;}
+.bo-full-profile .wombat-identity{padding:15px 20px 15px 225px;}
+.bo-full-profile .wombat-identity-text{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;}
+.bo-full-profile .page-title{margin-bottom:4px;font-family:var(--fontspecial);font-size:38px;}
+.bo-full-profile .wombat-identity-text>strong{margin:0;line-height:1.4;}
+.bo-full-profile .wombat-presence{margin:0;padding:0;font-size:var(--little-size);}
+.bo-full-profile .wombat-presence:empty{display:none;}
+.bo-full-profile .wombat-heraldry img{max-width:90px;max-height:105px;}
+
+/* 03 — STRUCTURE ET AVATAR */
+:is(.wombat-aside,.bo-full-profile) .user_profile{display:grid;grid-template-columns:200px minmax(0,1fr);align-items:stretch;gap:15px;padding:10px 0;background:none;}
+.wombat-sidebar,:is(.wombat-aside,.bo-full-profile) .profile_infos{display:flex;flex-direction:column;gap:8px;min-width:0;}
+.wombat-sidebar{position:relative;margin-top:-95px;}
+:is(.wombat-aside,.bo-full-profile) .profile_avatar{position:relative;width:100%;padding:4px;border:1px solid var(--accentClr);border-radius:29px 9px 29px 9px;background:var(--neutralDark);box-shadow:var(--shadowBox);}
+:is(.wombat-aside,.bo-full-profile) .profile_avatar img{display:block;width:100%;aspect-ratio:5/8;object-fit:cover;border:2px solid var(--accentClr);border-radius:25px 5px 25px 5px;}
+:is(.wombat-aside,.bo-full-profile) .profile_infos{min-height:0;overflow-wrap:anywhere;}
+.wombat-aside .profile_infos{contain:size;font-size:var(--little-size);}
+.bo-full-profile .profile_infos{gap:10px;font-size:var(--normal-size);}
+.bo-full-profile .wombat-sidebar{z-index:2;align-self:start;}
+.bo-full-profile .profile_avatar img{height:auto;}
+
+/* 04 — CHAMPS DE PROFIL */
+:is(.wombat-aside,.bo-full-profile) .profile_content,.bo-full-profile .profile_inventory,.wombat-activity{background:var(--neutralDark);border-radius:5px;}
+:is(.wombat-aside,.bo-full-profile) .profile_content,.bo-full-profile .profile_inventory{min-height:0;min-width:0;max-height:none;border:1px solid var(--neutralDarker);}
+.wombat-aside .profile_content{flex:1;height:0;overflow:auto;padding:10px;}
+.bo-full-profile :is(.profile_content,.profile_inventory){height:auto;overflow:visible;padding:15px;}
+:is(.wombat-aside,.bo-full-profile) .profile_field{display:block;min-width:0;}
+.wombat-aside .profile_field{margin:0 0 8px;padding-bottom:4px;}
+.bo-full-profile .profile_field{margin:0;padding:0;}
+:is(.wombat-aside,.bo-full-profile) .profile_field label{display:block;margin-bottom:4px;color:var(--accentClr)!important;font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;line-height:1.3;}
+:is(.wombat-aside,.bo-full-profile) .profile_field label>span{display:inline;color:inherit!important;font:inherit;}
+:is(.wombat-aside,.bo-full-profile) .profile_field label::before{content:"❈ ";}
+:is(.wombat-aside,.bo-full-profile) .profile_field field{display:block;min-width:0;font-weight:400;line-height:1.4;}
+:is(.wombat-aside,.bo-full-profile) .profile_field field img{max-width:100%;height:auto;}
+.wombat-aside .profile_field[hidden],.wombat-aside .wombat-gif label{display:none!important;}
+.bo-full-profile .profile_field field{position:relative;line-height:1.5;text-align:justify;overflow-wrap:anywhere;}
+.bo-full-profile .profile_field .field_uneditable{font-weight:400;}
+.bo-full-profile .profile_content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;align-items:start;gap:15px 25px;}
+.bo-full-profile .profile_content>:is(.profile_field:has(textarea),.profile_field.field-full,.submit-buttons){grid-column:1/-1;}
+.wombat-section{margin:0 0 10px;padding:5px;background:var(--accentClr);color:var(--neutral);font:400 var(--medium-size) var(--fontspecial);text-align:center;border-radius:3px;}
+.bo-full-profile .profile_inventory{display:block;flex:1;}
+.bo-full-profile .profile_inventory .wombat-section{font-size:var(--large-size);line-height:1.2;padding:8px;}
+.bo-full-profile .profile_wallet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;margin:15px 0;gap:10px;}
+.bo-full-profile .profile_wallet .profile_field{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;padding:5px 10px;}
+.bo-full-profile .profile_wallet .profile_field+.profile_field{border-left:1px solid var(--neutralDarker);}
+.bo-full-profile .profile_wallet .profile_field:only-child{grid-column:1/-1;}
+.bo-full-profile .profile_wallet label{display:inline;margin:0;font-size:var(--little-size);letter-spacing:0;text-transform:none;}
+.bo-full-profile .profile_wallet field{font-size:var(--normal-size);font-weight:600;text-align:center;}
+.bo-full-profile .profile_wallet .field_uneditable{font-weight:600;}
+.bo-full-profile .profile_wallet input{width:90px;max-width:100%;}
+.bo-full-profile .profile_possessions{padding:5px 0;}
+.bo-full-profile .profile_inventory textarea{width:100%;min-height:150px;resize:vertical;}
+.bo-full-profile .ajax-profil_edit{left:auto;right:0;top:0;cursor:pointer;}
+.bo-full-profile .profile_wallet .ajax-profil_edit{right:-18px;}
+.bo-full-profile .ajax-profil_valid{cursor:pointer;}
+.bo-full-profile .profile_field .field_editable :is(input,textarea,select){max-width:100%;}
+
+/* 05 — GIF */
+.wombat-aside .wombat-gif{padding:0;margin:0 auto;width:200px;max-width:100%;flex-shrink:0;}
+.bo-full-profile .wombat-gif{padding:0;margin:0;}
+.bo-full-profile .wombat-gif label{display:none;}
+:is(.wombat-aside,.bo-full-profile) .wombat-gif img{display:block;width:100%;max-width:200px;height:auto!important;aspect-ratio:53/30;object-fit:cover;margin:0 auto;border:1px solid var(--accentClr);border-radius:5px;}
+.wombat-aside .wombat-gif img{width:100%!important;max-width:200px!important;}
+
+/* 06 — CONTACTS ET ACTIONS */
+:is(.wombat-aside,.bo-full-profile) :is(.profile_contact,.profile_admin),.wombat-stats{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;}
+:is(.wombat-aside,.bo-full-profile) .profile_contact{gap:6px;float:none;margin:0;padding:8px;background:var(--accentClr);color:var(--neutral);border-radius:5px;}
+:is(.wombat-aside,.bo-full-profile) .profile_contact a,.wombat-aside .followBtn::before{color:inherit;}
+:is(.wombat-aside,.bo-full-profile) .profile_contact img{max-width:24px;max-height:24px;object-fit:contain;}
+:is(.wombat-aside,.bo-full-profile) .profile_admin{gap:8px;padding:10px;background:var(--neutralDark);border-top:3px double var(--accentClr);border-radius:0 0 5px 5px;}
+:is(.wombat-aside,.bo-full-profile) :is(.profile_admin a,.followBtn){display:inline-flex;align-items:center;justify-content:center;padding:6px 12px!important;background:var(--accentClr);color:var(--neutral);border:0;border-radius:4px;font-size:var(--little-size);font-weight:500;cursor:pointer;}
+:is(.wombat-aside,.bo-full-profile) :is(.profile_admin a,.followBtn):hover{opacity:.8;}
+.wombat-aside :is(a,button):focus-visible{outline:2px solid var(--accentClr);outline-offset:2px;}
+.bo-full-profile :is(.profile_contact,.profile_admin){font-size:0;}
+.bo-full-profile .profile_contact{justify-content:space-evenly;}
+.bo-full-profile .profile_contact>div:not(:has(a[href])),.bo-full-profile .profile_contact:not(:has(a[href])){display:none;}
+.bo-full-profile .profile_contact .bo-contact-icon{display:inline-flex!important;align-items:center;justify-content:center;width:28px;height:28px;transition:opacity .2s ease,transform .2s ease;}
+.bo-full-profile .profile_contact .bo-contact-icon svg{display:block;width:21px;height:21px;pointer-events:none;}
+.bo-full-profile .profile_contact .bo-contact-icon:hover{opacity:.7;transform:translateY(-2px);}
+.bo-full-profile .profile_contact .bo-contact-icon:focus-visible{outline:1px solid currentColor;outline-offset:-2px;}
+
+/* 07 — STATISTIQUES */
+.wombat-activity{padding:8px;border:1px solid var(--accentClr);text-align:center;font-size:var(--little-size);}
+.wombat-aside .wombat-activity .profile_field{margin:0;padding:0;line-height:1.5;}
+:is(.wombat-aside,.bo-full-profile) .wombat-activity :is(label,field){letter-spacing:0;text-transform:none;}
+.wombat-aside .wombat-activity :is(label,field){font-size:inherit;margin:0;}
+:is(.wombat-aside,.bo-full-profile) .wombat-activity label::before,.bo-full-profile .profile_wallet label::before{content:none;}
+.wombat-activity a{font-size:inherit;color:var(--accentClr);}
+.wombat-stats{gap:6px;margin:6px 0;padding:6px 0;border-block:1px solid var(--accentClr);}
+.wombat-stats span+span::before{content:"❈";color:var(--accentClr);margin-right:6px;}
+.bo-full-profile .wombat-activity{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:10px;}
+.bo-full-profile .wombat-activity .profile_field{grid-column:1/-1;}
+.bo-full-profile .wombat-activity :is(label,field){font-size:var(--little-size);text-align:center;}
+.bo-full-profile .wombat-activity .profile_counter{grid-column:auto;}
+.bo-full-profile .wombat-activity .profile_counter field{font-weight:600;line-height:1.2;}
+.bo-full-profile .wombat-activity .profile_search{grid-column:1/-1;text-align:center;font-size:var(--little-size);padding-bottom:8px;border-bottom:1px solid var(--neutralDarker);}
+
+/* 08 — RESPONSIVE ET ACCESSIBILITE */
+@media(max-width:600px){.wombat-identity,.bo-full-profile .wombat-identity{padding:12px;min-height:0;}:is(.wombat-aside,.bo-full-profile) .user_profile,.bo-full-profile :is(.profile_content,.profile_wallet){grid-template-columns:minmax(0,1fr);}.wombat-sidebar,.bo-full-profile .wombat-sidebar{width:min(200px,100%);margin:0 auto;}:is(.wombat-aside,.bo-full-profile) .page-title{font-size:var(--large-size);}.wombat-heraldry img,.bo-full-profile .wombat-heraldry img{max-width:65px;}.bo-full-profile .wombat-heraldry img{max-height:80px;}.wombat-aside .profile_infos{contain:none;}.wombat-aside .profile_content{flex:none;height:auto;max-height:300px;}.bo-full-profile .profile_wallet .profile_field+.profile_field{border-left:0;}}
+@media(prefers-reduced-motion:reduce){.wombat-aside,.wombat-overlay{transition:none;}}
