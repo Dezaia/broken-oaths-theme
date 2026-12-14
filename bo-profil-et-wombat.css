@@ -36,7 +36,7 @@
 .wombat-sidebar,:is(.wombat-aside,.bo-full-profile) .profile_infos{display:flex;flex-direction:column;gap:8px;min-width:0;}
 .wombat-sidebar{position:relative;margin-top:-95px;}
 :is(.wombat-aside,.bo-full-profile) .profile_avatar{position:relative;width:100%;padding:4px;border:1px solid var(--accentClr);border-radius:29px 9px 29px 9px;background:var(--neutralDark);box-shadow:var(--shadowBox);}
-:is(.wombat-aside,.bo-full-profile) .profile_avatar img{display:block;width:100%;aspect-ratio:5/8;object-fit:cover;border:2px solid var(--accentClr);border-radius:25px 5px 25px 5px;}
+:is(.wombat-aside,.bo-full-profile) .profile_avatar img{display:block;width:100%;aspect-ratio:auto;object-fit:cover;border:2px solid var(--accentClr);border-radius:25px 5px 25px 5px;}
 :is(.wombat-aside,.bo-full-profile) .profile_infos{min-height:0;overflow-wrap:anywhere;}
 .wombat-aside .profile_infos{contain:size;font-size:var(--little-size);}
 .bo-full-profile .profile_infos{gap:10px;font-size:var(--normal-size);}
