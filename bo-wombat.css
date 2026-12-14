@@ -44,7 +44,7 @@
 
 /* 05 — GIF */
 .wombat-aside .wombat-gif{padding:0;margin:0;}
-.wombat-gif img{display:block;width:100%;height:86px!important;object-fit:cover;border:1px solid var(--accentClr);border-radius:5px;}
+.wombat-aside .wombat-gif img{display:block;width:100%;max-width:265px;height:auto!important;aspect-ratio:53/30;object-fit:cover;margin:0 auto;border:1px solid var(--accentClr);border-radius:5px;}
 
 /* 06 — CONTACTS ET ACTIONS */
 .wombat-aside :is(.profile_contact,.profile_admin),.wombat-stats{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;}
