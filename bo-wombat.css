@@ -43,8 +43,8 @@
 .wombat-section{margin:0 0 10px;padding:5px;background:var(--accentClr);color:var(--neutral);font:400 var(--medium-size) var(--fontspecial);text-align:center;border-radius:3px;}
 
 /* 05 — GIF */
-.wombat-aside .wombat-gif{padding:0;margin:0;}
-.wombat-aside .wombat-gif img{display:block;width:100%;max-width:265px;height:auto!important;aspect-ratio:53/30;object-fit:cover;margin:0 auto;border:1px solid var(--accentClr);border-radius:5px;}
+.wombat-aside .wombat-gif{padding:0;margin:0 auto;width:200px;max-width:100%;flex-shrink:0;}
+.wombat-aside .wombat-gif img{display:block;width:100%!important;max-width:200px!important;height:auto!important;aspect-ratio:53/30;object-fit:cover;margin:0 auto;border:1px solid var(--accentClr);border-radius:5px;}
 
 /* 06 — CONTACTS ET ACTIONS */
 .wombat-aside :is(.profile_contact,.profile_admin),.wombat-stats{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;}
