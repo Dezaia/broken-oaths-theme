@@ -1771,11 +1771,13 @@
 }
 
 /* 18 — HARMONISATION DES ARRONDIS : FICHES BO */
-.bo-fiche,.bo-presa{border-radius:5px}
-.bo-fiche-head,.bo-presa-head{border-radius:5px 5px 0 0}
+.bo-fiche,.bo-presa,.bo-chrono,.bo-pvcat,.bo-links{border-radius:5px}
+.bo-fiche-head,.bo-presa-head,.bo-chrono-head,.bo-pvcat-head{border-radius:5px 5px 0 0}
 .bo-presa-info,.bo-presa-chrono,.bo-presa-player-body,.bo-fiche-code,.bo-presa-code{border-radius:5px}
 .bo-fiche-accordion-toggle,.bo-presa-drawer-toggle,.bo-presa .bo-presa-drawers>details:not(.bo-presa-drawer)>summary::after{border-radius:5px}
 .bo-fiche-accordion summary,.bo-presa-drawer summary,.bo-presa .bo-presa-drawers>details:not(.bo-presa-drawer)>summary{border-radius:5px}
+.bo-pvcat-front,.bo-pvcat-back{border-radius:5px}
+.bo-pvcat-back::after{border-radius:3px}
 
 /* ============================================================
    [03] MODULES : CHRONOLOGIE
