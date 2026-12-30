@@ -1862,7 +1862,7 @@
 }
 .bo-chrono-controls {
   display: none;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: 1.3fr repeat(3, minmax(0, 1fr));
   gap: 10px;
   padding: 18px 22px 14px;
   background: color-mix(in srgb, var(--bc-surface) 60%, transparent);
@@ -1907,19 +1907,18 @@
   outline-offset: 2px;
 }
 .bo-chrono-search {
-  grid-column: span 2;
+  grid-column: auto;
 }
 .bo-chrono-actions {
   grid-column: 1/-1;
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: center;
   gap: 8px;
 }
 .bo-chrono-count {
-  font-size: 11px;
-  opacity: 0.8;
+  display: none;
 }
 .bo-chrono-action-buttons {
   display: flex;
