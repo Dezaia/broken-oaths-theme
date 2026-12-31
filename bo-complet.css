@@ -5437,6 +5437,7 @@ a.forumtitle::before {
   background-color: var(--neutralDark);
   border-radius: 5px;
   padding: 5px;
+  line-height: 1.28;
 }
 .forum_desc img {
   width: auto;
