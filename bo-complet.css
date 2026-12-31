@@ -61,7 +61,7 @@
   --humain: #653a43;
   --nain: #b18c53;
   --little-size: 12px;
-  --normal-size: 14px;
+  --normal-size: 13px;
   --medium-size: 16px;
   --large-size: 26px;
   --title-size: 30px;
@@ -202,7 +202,7 @@
   padding: 16px 42px 8px;
   font-family: var(--font);
   font-size: var(--normal-size);
-  line-height: 1.7;
+  line-height: 1.6;
   text-align: justify;
   overflow-wrap: anywhere;
 }
@@ -258,7 +258,7 @@
 }
 .bo-fiche-chapter-initial {
   font-family: var(--fontspecial), Georgia, serif;
-  font-size: 38px;
+  font-size: 30px;
   line-height: 1;
   font-weight: normal;
 }
@@ -283,21 +283,6 @@
   max-width: 100%;
   height: auto;
 }
-.bo-fiche-dropcap {
-  display: inline-block;
-  vertical-align: baseline;
-  position: relative;
-  top: 3px;
-  float: none !important;
-  font-family: var(--fontspecial), Georgia, serif !important;
-  font-size: 46px !important;
-  font-weight: normal;
-  line-height: 0.75 !important;
-  color: var(--fiche-accent);
-  margin: 0 5px 0 0;
-  padding: 0;
-}
-
 /* 02 — FICHES NARRATIVES : TIROIRS ET CODES */
 .bo-fiche-registers {
   position: relative;
@@ -401,6 +386,12 @@
 .bo-fiche-accordion[open] .bo-fiche-accordion-toggle {
   background: color-mix(in srgb, var(--fiche-accent) 12%, transparent);
 }
+.bo-fiche-toggle-plus,.bo-fiche-toggle-minus{
+   position:relative;
+   top:-1px;
+   left:0;
+   line-height:1
+}
 .bo-fiche-accordion-content {
   position: relative;
   padding: 21px 30px 25px;
@@ -408,7 +399,7 @@
   color: var(--fiche-ink);
   font-family: var(--font);
   font-size: var(--normal-size);
-  line-height: 1.7;
+  line-height: 1.6;
 }
 .bo-fiche-accordion-content p,
 .bo-fiche-accordion-content > div:not([class]) {
@@ -1110,9 +1101,6 @@
   .bo-fiche-chapter-line {
     height: 2px;
   }
-  .bo-fiche-dropcap {
-    font-size: 40px !important;
-  }
   .bo-fiche-registers-title {
     font-size: 21px;
   }
@@ -1220,7 +1208,7 @@
 .bo-fiche-bottin,
 .bo-fiche-texte {
   white-space: pre-line;
-  line-height: 1.7;
+  line-height: 1.6;
 }
 
 /* 14 — TYPOGRAPHIES RP : GRAS */
@@ -4818,8 +4806,8 @@ html {
   border: 1px solid var(--neutralDarker);
   border-radius: 5px;
   color: var(--textColor);
-  font-size: 14px;
-  line-height: 1.7;
+  font-size: var(--normal-size);
+  line-height: 1.6;
   text-align: left;
   overflow-wrap: break-word;
 }
