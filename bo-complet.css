@@ -2198,14 +2198,13 @@
   display: flex;
   grid-column: 1/-1;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 10px;
   flex-wrap: wrap;
   margin-top: 3px;
 }
 .bo-pvcat-count {
-  font-size: 11px;
-  opacity: 0.8;
+  display: none
 }
 .bo-pvcat-reset {
   cursor: pointer;
