@@ -5,7 +5,7 @@
    [03] Modules : chronologie
    [04] Modules : postes vacants
    [05] Modules : bottins
-   [06] Modules : profil et Wombat
+   [06] Modules : profil et Wombat et faction
    [07] Structure et éléments généraux
    [08] Notifications et changement de compte
    [09] Navbar et fanion
@@ -3539,6 +3539,200 @@ font-size:12px}
 .bo-faction-view>input[value="map"]:checked~.bo-faction-banner
 {
 display:none}
+
+.bo-faction-view>input[value="map"]:checked~.bo-faction-map
+{
+display:flex}
+
+.bo-faction-side
+{
+	width:125px;
+	flex-shrink:0;
+	box-sizing:border-box;
+	display:flex;
+	flex-direction:column;
+	justify-content:space-between;
+	align-items:center;
+	gap:12px;
+	padding:14px 9px;
+	border:1px solid var(--neutralDarker);
+	border-radius:5px;
+	background:var(--neutralDark);
+text-align:center}
+
+.bo-faction-capital-icon
+{
+	color:var(--accentClr);
+font-size:20px}
+
+.bo-faction-capital-title
+{
+	font-size:10px;
+	font-weight:700;
+	text-transform:uppercase;
+	letter-spacing:1px;
+color:var(--accentClr)}
+
+.bo-faction-capital-name
+{
+	font-size:12px;
+color:var(--contrast)}
+
+.bo-faction-capital-name+.bo-faction-capital-title
+{
+margin-top:16px}
+
+.bo-faction-switch
+{
+	display:block;
+	width:100%;
+	box-sizing:border-box;
+	padding:8px 4px;
+	border:1px solid var(--accentClr);
+	border-radius:4px;
+	color:var(--accentClr);
+	font-size:10px;
+	font-weight:700;
+	text-align:center;
+	cursor:pointer;
+transition:.2s}
+
+.bo-faction-switch:hover
+{
+	background:var(--accentClr);
+color:var(--neutral)}
+
+.bo-faction-switch.image
+{
+display:none}
+
+.bo-faction-module:has(input[value="map"]:checked) .bo-faction-switch.map
+{
+display:none}
+
+.bo-faction-module:has(input[value="map"]:checked) .bo-faction-switch.image
+{
+display:block}
+
+@media(max-width:600px)
+{
+	.bo-faction-module
+	{
+	gap:6px}
+
+	.bo-faction-view
+	{
+	height:180px}
+
+	.bo-faction-side
+	{
+		width:90px;
+		padding:10px 5px;
+	gap:6px}
+
+	.bo-faction-capital-title
+	{
+	font-size:8px}
+
+	.bo-faction-capital-name
+	{
+	font-size:10px}
+
+	.bo-faction-switch
+	{
+		font-size:9px;
+	padding:6px 2px}
+
+	.bo-faction-flags
+	{
+	gap:2px}
+
+	.bo-faction-flags.left
+	{
+	left:3px}
+
+	.bo-faction-flags.right
+	{
+	right:3px}
+
+	.bo-faction-flag
+	{
+		width:39px;
+		padding:9px 2px 16px;
+	gap:3px}
+
+	.bo-faction-flag.short
+	{
+	height:92px}
+
+	.bo-faction-flag.long
+	{
+	height:179px}
+
+	.bo-faction-flag-icon
+	{
+	font-size:13px}
+
+	.bo-faction-flag-icon svg
+	{
+		width:15px;
+	height:15px}
+
+	.bo-faction-flag-label
+	{
+		font-size:6px;
+	letter-spacing:0}
+
+	.bo-faction-flag-value
+	{
+	font-size:9px}
+}
+
+/* ICÔNES SVG — FACTIONS */
+.bo-faction-flag-icon,.bo-faction-map-icon
+{
+	display:block;
+	flex-shrink:0;
+	width:18px;
+	height:18px;
+	background:currentColor;
+	mask-repeat:no-repeat;
+	mask-position:center;
+mask-size:contain}
+
+.bo-icon-treasure
+{
+mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13.563 18.896a6 6 0 1 1-8.459-8.459'/%3E%3Ccircle cx='15' cy='9' r='6'/%3E%3C/svg%3E")}
+
+.bo-icon-support
+{
+mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z'/%3E%3Cpath d='M5 21h14'/%3E%3C/svg%3E")}
+
+.bo-icon-military
+{
+mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z'/%3E%3Cpath d='M12 22V2'/%3E%3C/svg%3E")}
+
+.bo-icon-regions
+{
+mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 5V3'/%3E%3Cpath d='M14 5V3'/%3E%3Cpath d='M15 21v-3a3 3 0 0 0-6 0v3'/%3E%3Cpath d='M18 3v8'/%3E%3Cpath d='M18 5H6'/%3E%3Cpath d='M22 11H2'/%3E%3Cpath d='M22 9v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9'/%3E%3Cpath d='M6 3v8'/%3E%3C/svg%3E")}
+
+.bo-icon-map
+{
+mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z'/%3E%3Cpath d='M9 3v15M15 6v15'/%3E%3C/svg%3E")}
+
+.bo-faction-map-icon
+{
+	width:38px;
+	height:38px;
+color:var(--accentClr)}
+
+@media(max-width:600px)
+{
+	.bo-faction-flag-icon
+	{
+		width:15px;
+	height:15px}
+}
 
 /* ============================================================
    [07] STRUCTURE ET ÉLÉMENTS GÉNÉRAUX
