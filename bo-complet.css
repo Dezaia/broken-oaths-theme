@@ -1759,13 +1759,34 @@
 }
 
 /* 18 — HARMONISATION DES ARRONDIS : FICHES BO */
-.bo-fiche,.bo-presa,.bo-chrono,.bo-pvcat,.bo-links{border-radius:5px}
-.bo-fiche-head,.bo-presa-head,.bo-chrono-head,.bo-pvcat-head{border-radius:5px 5px 0 0}
-.bo-presa-info,.bo-presa-chrono,.bo-presa-player-body,.bo-fiche-code,.bo-presa-code{border-radius:5px}
-.bo-fiche-accordion-toggle,.bo-presa-drawer-toggle,.bo-presa .bo-presa-drawers>details:not(.bo-presa-drawer)>summary::after{border-radius:5px}
-.bo-fiche-accordion summary,.bo-presa-drawer summary,.bo-presa .bo-presa-drawers>details:not(.bo-presa-drawer)>summary{border-radius:5px}
-.bo-pvcat-front,.bo-pvcat-back{border-radius:5px}
-.bo-pvcat-back::after{border-radius:3px}
+
+.bo-fiche,.bo-presa,.bo-chrono,.bo-pvcat,.bo-links
+{
+border-radius:5px}
+
+.bo-fiche-head,.bo-presa-head,.bo-chrono-head,.bo-pvcat-head
+{
+border-radius:5px 5px 0 0}
+
+.bo-presa-info,.bo-presa-chrono,.bo-presa-player-body,.bo-fiche-code,.bo-presa-code
+{
+border-radius:5px}
+
+.bo-fiche-accordion-toggle,.bo-presa-drawer-toggle,.bo-presa .bo-presa-drawers>details:not(.bo-presa-drawer)>summary::after
+{
+border-radius:5px}
+
+.bo-fiche-accordion summary,.bo-presa-drawer summary,.bo-presa .bo-presa-drawers>details:not(.bo-presa-drawer)>summary
+{
+border-radius:5px}
+
+.bo-pvcat-front,.bo-pvcat-back
+{
+border-radius:5px}
+
+.bo-pvcat-back::after
+{
+border-radius:3px}
 
 /* ============================================================
    [03] MODULES : CHRONOLOGIE
@@ -2761,7 +2782,7 @@
 }
 
 /* ============================================================
-   [06] MODULES : PROFIL ET WOMBAT
+   [06] MODULES : PROFIL ET WOMBAT ET FACTION
    ============================================================ */
 
 /* ==================================================
@@ -3382,6 +3403,142 @@
     transition: none;
   }
 }
+/* ==================================================
+                 FICHES DE FACTIONS
+   ================================================== */
+.bo-faction-module
+{
+	display:flex;
+	gap:10px;
+	width:100%;
+	max-width:750px;
+	margin:0 auto 25px;
+align-items:stretch}
+
+.bo-faction-view
+{
+	position:relative;
+	flex:1;
+	min-width:0;
+height:230px}
+
+.bo-faction-view>input
+{
+	position:absolute;
+	opacity:0;
+	width:1px;
+	height:1px;
+pointer-events:none}
+
+.bo-faction-banner
+{
+	position:relative;
+	width:100%;
+	height:100%;
+	margin:0;
+	overflow:hidden;
+	border-radius:5px;
+	background:var(--neutralDark);
+	border:1px solid var(--neutralDarker);
+box-sizing:border-box}
+
+.bo-faction-banner>img
+{
+	display:block;
+	width:100%;
+	height:100%;
+object-fit:cover}
+
+.bo-faction-flags
+{
+	position:absolute;
+	top:0;
+	display:flex;
+	align-items:flex-start;
+gap:3px}
+
+.bo-faction-flags.left
+{
+left:10px}
+
+.bo-faction-flags.right
+{
+right:10px}
+
+.bo-faction-flag
+{
+	box-sizing:border-box;
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+	gap:5px;
+	width:62px;
+	padding:13px 3px 22px;
+	background:var(--accentClr);
+	color:var(--neutral);
+	text-align:center;
+clip-path:polygon(0 0,100% 0,100% calc(100% - 17px),50% 100%,0 calc(100% - 17px))}
+
+.bo-faction-flag.short
+{
+height:115px}
+
+.bo-faction-flag.long
+{
+height:215px}
+
+.bo-faction-flag-icon
+{
+	font-size:16px;
+line-height:1}
+
+.bo-faction-flag-icon svg
+{
+display:block}
+
+.bo-faction-flag-label
+{
+	font-size:8px;
+	line-height:1.2;
+	font-weight:600;
+	text-transform:uppercase;
+letter-spacing:.3px}
+
+.bo-faction-flag-value
+{
+	font-size:11px;
+	font-weight:700;
+line-height:1.1}
+
+.bo-faction-map
+{
+	display:none;
+	width:100%;
+	height:100%;
+	box-sizing:border-box;
+	border:1px solid var(--neutralDarker);
+	border-radius:5px;
+	background:var(--neutralDark);
+	align-items:center;
+	justify-content:center;
+	flex-direction:column;
+	gap:10px;
+	color:var(--contrast);
+text-align:center}
+
+.bo-faction-map svg
+{
+	width:38px;
+	height:38px;
+color:var(--accentClr)}
+
+.bo-faction-map span
+{
+font-size:12px}
+
+.bo-faction-view>input[value="map"]:checked~.bo-faction-banner
+{
+display:none}
 
 /* ============================================================
    [07] STRUCTURE ET ÉLÉMENTS GÉNÉRAUX
